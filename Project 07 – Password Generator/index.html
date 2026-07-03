@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Random Password Generator</h1>
+
+    <div class="password-box">
+      <input type="text" id="passwordOutput" readonly placeholder="Your password" />
+      <button id="copyBtn" class="copy-btn" title="Copy">📋</button>
+    </div>
+
+    <button id="generateBtn" class="generate-btn">Generate Password</button>
+
+    <p class="hint">Password length: minimum 8 characters</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

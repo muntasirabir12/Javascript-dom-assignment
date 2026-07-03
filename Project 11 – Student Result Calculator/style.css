@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.container {
+  background: #ffffff;
+  padding: 40px 45px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 360px;
+}
+
+h1 {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #11998e;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+#calculateBtn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #11998e;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#calculateBtn:hover {
+  background: #0c7268;
+}
+
+.result-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.result-box p {
+  font-size: 1.1rem;
+  color: #222;
+  margin: 6px 0;
+}
+
+#gradeText {
+  font-weight: bold;
+  font-size: 1.3rem;
+}

@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #654ea3, #eaafc8);
+}
+
+.container {
+  background: #ffffff;
+  padding: 40px 45px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 340px;
+}
+
+h1 {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.password-box {
+  display: flex;
+  align-items: center;
+  border: 2px solid #654ea3;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+#passwordInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 10px;
+  font-size: 1rem;
+}
+
+#toggleBtn {
+  border: none;
+  background: #654ea3;
+  padding: 12px 15px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.checkbox-label input {
+  cursor: pointer;
+}
